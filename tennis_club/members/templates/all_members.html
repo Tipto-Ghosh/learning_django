@@ -1,0 +1,22 @@
+{% extends "master.html" %} 
+{% load static %} {% block title %}
+My Tennis Club - List of all members 
+{% endblock %} {% block extra_head %}
+
+<link rel="stylesheet" href="{% static 'css/global.css' %}" />
+<link rel="stylesheet" href="{% static 'css/all_members.css' %}" />
+
+{% endblock %} {% block content %}
+
+<div class="mycard">
+  <h1>List of all members</h1>
+  <ul>
+    {% for member in members %}
+    <li onclick="window.location.href='/members/{{ member.id }}/'">
+      {{ member.firstname }} {{ member.lastname }}
+    </li>
+    {% endfor %}
+  </ul>
+
+</div>
+{% endblock %}

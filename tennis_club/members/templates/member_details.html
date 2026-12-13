@@ -1,0 +1,24 @@
+{% extends "master.html" %}
+{% load static %}
+{% block title %} Details about {{
+member.firstname }} {{ member.lastname }}
+{% endblock %}
+
+{% block extra_head %}
+<link rel="stylesheet" href="{% static 'css/global.css' %}" />
+<link rel="stylesheet" href="{% static 'css/member_details.css' %}" />
+{% endblock extra_head %}
+
+
+
+{% block content %}
+<div class="mycard">
+  <h1>{{ member.firstname }} {{ member.lastname }}</h1>
+  <p>Phone {{ member.phone }}</p>
+  <p>Member since: {{ member.joined_date }}</p>
+</div>
+<div class="goBack">
+  <a href="{% url 'members' %}" class="btn">Back to all members</a>
+</div>
+
+{% endblock %}
