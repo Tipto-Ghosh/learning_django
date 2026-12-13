@@ -12,7 +12,7 @@ My Tennis Club - List of all members
   <h1>List of all members</h1>
   <ul>
     {% for member in members %}
-    <li onclick="window.location.href='/members/{{ member.id }}/'">
+    <li onclick="window.location.href='/members/{{ member.slug }}/'">
       {{ member.firstname }} {{ member.lastname }}
     </li>
     {% endfor %}

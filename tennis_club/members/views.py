@@ -1,5 +1,6 @@
 from django.http import HttpResponse
 from django.template import loader
+from django.shortcuts import get_object_or_404
 from .models import Member
 
 
@@ -13,8 +14,8 @@ def members(request):
     return HttpResponse(template.render(context, request))
 
 
-def member_details(request, member_id):
-    member = Member.objects.get(id=member_id)
+def member_details(request, slug):
+    member = get_object_or_404(Member, slug=slug)
     template = loader.get_template('member_details.html')
     context = {
         'member': member,
