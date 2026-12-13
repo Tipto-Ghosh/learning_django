@@ -1,40 +1,42 @@
 # Django Learning Journey
 
-A hands-on journey into Django web development, following the [W3Schools Django Tutorial](https://www.w3schools.com/django/). This repository contains my learning notes, code implementations, experiments, and practical exercises as I explore Django and its ecosystem.
+A hands-on journey into Django web development, following the [W3Schools Django Tutorial](https://www.w3schools.com/django/). This repository documents my learning journey through practical implementations, code examples, and experiments while exploring Django and its ecosystem.
 
 ## Learning Progress
 
 - [x] Django Introduction and Setup
 - [x] Django Projects and Applications
-- [x] Django Views and URLs
+- [x] Django Views and URL Routing
 - [x] Django Templates
 - [x] Django Models
 - [x] Django QuerySets
 - [x] Django Static Files
-- [ ] PostgreSQL Integration
-- [ ] Django Forms
-- [ ] Django Admin
-- [ ] Django CRUD Operations
-- [ ] Django Authentication
-- [ ] Advanced Django Concepts
+- [x] Django Database Integration
+- [x] Django Forms
+- [x] Django Admin
+- [x] Django CRUD Operations
+- [x] Django Authentication
+- [x] Django Relationships and Advanced Concepts
+- [ ] Django Bootstrap 5 *(Skipped due to compatibility concerns with the latest Django version)*
 
-*Progress will be updated as I move forward.*
+**Status:** Completed the W3Schools Django Tutorial, excluding Django Bootstrap 5.
 
 ## Tech Stack
 
 - **Language:** Python
 - **Framework:** Django
-- **Database:** PostgreSQL (upcoming)
+- **Database:** SQLite
 - **Package Manager:** uv
 - **Version Control:** Git & GitHub
+- **Frontend:** HTML, CSS, JavaScript
 
 ## Getting Started
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/django-learning-journey.git
-cd django-learning-journey
+git clone https://github.com/YOUR_USERNAME/learning_django.git
+cd learning_django
 ```
 
 ### 2. Set Up the Environment
@@ -42,7 +44,8 @@ cd django-learning-journey
 ```bash
 uv sync
 ```
-### 3. Move into the Project Directory
+
+### 3. Navigate to the Django Project
 
 ```bash
 cd tennis_club
@@ -60,40 +63,58 @@ uv run python manage.py migrate
 uv run python manage.py runserver
 ```
 
-Open http://127.0.0.1:8000/ in your browser.
+Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/) in your browser.
 
 ## Project Structure
 
 ```text
-django-learning-journey/
+learning_django/
 │
-├── manage.py
-├── requirements.txt / pyproject.toml
-├── db.sqlite3
+├── .venv/
+├── .vscode/
 │
-├── myworld/
-│   ├── settings.py
-│   ├── urls.py
-│   └── ...
+├── tennis_club/
+│   │
+│   ├── members/
+│   │   ├── migrations/
+│   │   ├── static/
+│   │   ├── templates/
+│   │   ├── __init__.py
+│   │   ├── admin.py
+│   │   ├── apps.py
+│   │   ├── models.py
+│   │   ├── tests.py
+│   │   ├── urls.py
+│   │   └── views.py
+│   │
+│   ├── static/
+│   ├── staticfiles/
+│   │
+│   ├── tennis_club/
+│   │   ├── __init__.py
+│   │   ├── asgi.py
+│   │   ├── settings.py
+│   │   ├── urls.py
+│   │   └── wsgi.py
+│   │
+│   ├── db.sqlite3
+│   └── manage.py
 │
-├── members/
-│   ├── models.py
-│   ├── views.py
-│   ├── urls.py
-│   └── ...
-│
-└── README.md
+├── .env
+├── .gitignore
+├── .prettierignore
+├── pyproject.toml
+├── README.md
+└── uv.lock
 ```
-
-*The structure will evolve as I explore more Django features and build additional applications.*
 
 ## Learning Resource
 
 - [W3Schools – Django Tutorial](https://www.w3schools.com/django/)
 
-## Goal
+## Next Steps
 
-Build a solid understanding of Django by implementing concepts step by step and developing practical web applications along the way.
+With the Django fundamentals covered, the next goal is to apply these concepts in practical projects, explore Django REST Framework, and build more advanced web applications.
 
 ---
 
